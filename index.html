@@ -173,7 +173,7 @@
       padding: 0.6rem 0.55rem;
       border: 1px solid var(--border);
       border-radius: 5px;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
     }
     input[type="email"]:focus {
       outline: 2px solid var(--accent);
@@ -264,7 +264,7 @@
   <div class="cards">
     <!-- Event 1: Graduation -->
     <div class="card">
-      <div class="card-image-box" style="background-image: url('https://drive.google.com/thumbnail?id=19Ma7Q4KXrZ4Vmf-7KGEnDzOp7magqKTK&sz=w1000');"></div>
+      <div class="card-image-box" style="background-image: url('https://drive.google.com/thumbnail?id=1Vw9kDaOyCo1cJ1tJ2XoO4ogYhWJWz8fL&sz=w1000');"></div>
       <div class="card-content-box">
         <div>
           <span class="badge">Wed 3 Feb 2027</span>
@@ -274,8 +274,22 @@
             <li><strong>Time:</strong> 6:30 pm – Late</li>
             <li><strong>Location:</strong> Outdoors at The Forum, Curtin University</li>
           </ul>
+          
+          <!-- Embedded Map -->
+          <div style="margin: 0.75rem 0; border-radius: 8px; overflow: hidden;">
+            <iframe
+              src="https://maps.google.com/maps?q=The%20Forum%20Curtin%20University%20Kent%20St%20Bentley%20WA%206102&t=h&z=16&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="350"
+              style="border: 0; display: block;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Map of The Forum, Curtin University">
+            </iframe>
+          </div>
         </div>
-        <a class="ext-link" href="https://maps.google.com/?q=The+Forum+Curtin+University+Kent+St+Bentley+WA+6102" target="_blank" rel="noopener">View Campus Map &rarr;</a>
+        
       </div>
     </div>
 
@@ -288,30 +302,46 @@
           <h3>🏡 Margaret River Stay</h3>
           <p style="font-size:0.9rem; margin-top: 0.2rem;">
             Three nights relaxing together in a spacious Margaret River country AirBnB.
-            We will lock in a location once we have numbers confirmed.
-            Depending on numbers, we may need two locations as availability is reducing quickly.
           </p>
-          
-          <h4 style="margin-top: 0.8rem; color: var(--primary); font-size: 0.95rem; border-bottom: 1px solid var(--border); padding-bottom: 2px;">Potential AirBnB Locations:</h4>
-          
-          <div class="airbnb-columns-container">
-            <div>
-              <ul class="details-list" style="font-size: 0.88rem; margin: 0;">
-                <li>🏠 <a class="ext-link" href="https://www.airbnb.com.au/rooms/46322124?adults=12&check_in=2027-02-04&check_out=2027-02-07&children=0&infants=0&pets=0&wishlist_item_id=11007003424430&source_impression_id=p3_1794701902_P3lYu6hql8wQMp-J&previous_page_section_name=1000" target="_blank" rel="noopener">Caves Manor</a></li>
-                <li style="margin-top: 0.3rem;">🏠 <a class="ext-link" href="https://www.airbnb.com.au/rooms/27883606?adults=10&check_in=2027-02-04&check_out=2027-02-07&children=0&infants=0&pets=0&wishlist_item_id=11006179494541&source_impression_id=p3_1794702492_P3fFtpUacdvkww5S&previous_page_section_name=1000" target="_blank" rel="noopener">Margaret River Manor</a></li>
-              </ul>
-            </div>
-            <div>
-              <ul class="details-list" style="font-size: 0.88rem; margin: 0;">
-                <li>🏠 <a class="ext-link" href="https://www.airbnb.com.au/rooms/52678509?adults=10&check_in=2027-02-04&check_out=2027-02-07&children=0&infants=0&pets=0&wishlist_item_id=11006179476944&source_impression_id=p3_1794702492_P37b2SGFZ6QTCQpX&previous_page_section_name=1000" target="_blank" rel="noopener">Carpe Artes</a></li>
-                <li style="margin-top: 0.3rem;">🏠 <a class="ext-link" href="https://www.airbnb.com.au/rooms/44420704?adults=10&check_in=2027-02-04&check_out=2027-02-07&children=0&infants=0&pets=0&wishlist_item_id=11006179490253&source_impression_id=p3_1794702492_P3z3ia4lpPFRpsBJ&previous_page_section_name=1000" target="_blank" rel="noopener">Carpe Mykonos</a></li>
-              </ul>
-            </div>
-          </div>
+        
+          <div style="width: 100%;">
+          <ul class="details-list" style="font-size: 0.88rem; margin: 0;">
+            <li>🗺️ <a class="ext-link" href="https://www.airbnb.com.au/rooms/46322124?adults=12&check_in=2027-02-04&check_out=2027-02-07&children=0&infants=0&pets=0&wishlist_item_id=11007003424430&source_impression_id=p3_1794701902_P3lYu6hql8wQMp-J&previous_page_section_name=1000" target="_blank" rel="noopener">Caves Manor - 5 Star Estate minutes from Beach</a></li>
+            <li style="margin-top: 0.3rem; display: flex; gap: 0.4rem;">
+            <p style="font-size:0.9rem; margin-top: 0.2rem;">
+              Caves Manor is very private, backing onto the Cape to Cape walk through Leeuwin-Naturaliste National Park and is just minutes from everything. <br>
+              12 Guests • 6 Bedrooms • 9 Beds • 4.5 Bathrooms
+            </p>
+            </li>
+            <li style="margin-top: 0.3rem; display: flex; gap: 0.4rem;">
+              <span>🍷 </span>
+              <div>
+                <strong>In Margaret River</strong><br>
+                Boutique wineries, surfing breaks, and an artisan community shape this laid-back coastal hub.
+              </div>
+            </li>
+            <li style="margin-top: 0.3rem; display: flex; gap: 0.4rem;">
+              <span>🍕 </span>
+              <div>
+                <strong>Kitchen with a built-in pizza oven</strong><br>
+                Gather around the built-in pizza oven, with a full kitchen for meals shared at home.
+              </div>
+            </li>
+            <li style="margin-top: 0.3rem; display: flex; gap: 0.4rem;">
+              <span>🛋️ </span>
+              <div>
+                <strong>Room to spread out</strong><br>
+                Guests often praise the generous space, describing room for large groups to spread out and relax.
+              </div>
+            </li>
+          </ul>
+        </div>
 
           <div class="flight-note-banner">
             <span>✈️</span>
-            <span><strong>Jetstar</strong> operates Melbourne to Busselton Direct Wednesday, Friday &amp; Sunday (one flight each way per day)</span>
+            <span><strong>Jetstar</strong> operates Melbourne to Busselton Direct Wednesday, Friday &amp; Sunday <br>
+            We are currently booked on Flight <strong>JQ901</strong> for Sunday 7th February. <br>
+            <strong>Please Note: </strong>There is only one flight per day and seats are filling fast.</span>
           </div>
         </div>
       </div>
@@ -323,7 +353,7 @@
       <div class="card-content-box">
         <div>
           <span class="badge">Thu 4 Feb 2027</span>
-          <h3>🥩 Celebratory Dinner in Margaret River</h3>
+          <h3>🎉 Celebratory Dinner in Margaret River</h3>
           <p style="font-size:0.9rem; margin-top: 0.2rem;">Our first evening down in Margaret River, gathering together for a delicious celebratory dinner.</p>
           <ul class="details-list">
             <li><strong>Time:</strong> 6:30 pm – Late</li>
@@ -364,11 +394,12 @@
       <div class="card-image-box" style="background-image: url('https://drive.google.com/thumbnail?id=1GtB8sA5MOUif6gbUGF-AYA0wvuA0lI3z&sz=w1000');"></div>
       <div class="card-content-box">
         <div>
-          <span class="badge">Sat 30 Jan 2027</span>
+          <span class="badge">Thu 28 Jan 2027</span>
           <h3>🍽️ Proposed Degustation Dinner</h3>
-          <p style="font-size:0.9rem; margin-top: 0.2rem;">An intimate fine-dining degustation experience at Twenty Seats in Perth. This restaurant offers an exclusive dinner options with seats being released one month in advance. Please let us know by 30th November if you would like to attend as January dining opens on 1st December.</p>
+          <p style="font-size:0.9rem; margin-top: 0.2rem;">An intimate fine-dining degustation experience at Twenty Seats in Perth. This restaurant offers an exclusive dinner options with seats being released one month in advance. Bookings are now closed for this evening.</p>
           <ul class="details-list">
-            <li><strong>Time:</strong> 6:30 pm – Late</li>
+            <li><strong>Date:</strong> Thursday 28th January </li>
+            <li><strong>Time:</strong> 7:00 pm – 9:00 pm</li>
             <li><strong>Venue:</strong> Twenty Seats, Highgate WA</li>
           </ul>
         </div>
@@ -440,7 +471,7 @@
 </div>
 
 <script>
-  // Public Web App URL (PRE-CONFIGURED)
+  // Public Web App URL (PRE-CONFIGURED WITH YOUR LIVE ENDPOINT)
   const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbybqUbXMZ_6gLYcS7aoxvZi8s06UGowz8HDZn8veBGWJ99p5awajGiwfZoPkNepSa-N/exec";
 
   document.addEventListener("DOMContentLoaded", fetchAttendees);
@@ -484,6 +515,7 @@
       const tr = document.createElement("tr");
       tr.id = `row-${row.rowNumber}`;
       
+      // Cleanly extract only the single email address (or blank if not captured yet)
       const cleanEmail1 = extractCleanEmail(row.email1, 1);
       const cleanEmail2 = extractCleanEmail(row.email2, 2);
       
